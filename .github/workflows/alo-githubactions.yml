@@ -8,6 +8,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Imprime Olá
-      run: echo "OLÁ"
+        run: echo "OLÁ"
       - name: Imprime TCHAU
-      run: echo "TCHAU"
+        run: echo "TCHAU"
